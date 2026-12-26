@@ -27,6 +27,3 @@ This is a simple calculator that performs basic mathematical operations. It can 
 
 ## Purpose
 This project was built to practise frontend development and improve my understanding of HTML, CSS, JavaScript, and TypeScript.
-
-## Author
-Piyush Bharti
